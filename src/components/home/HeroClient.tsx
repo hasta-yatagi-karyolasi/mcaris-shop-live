@@ -104,6 +104,11 @@ export default function HeroClient({ settings }: HeroClientProps) {
     return () => clearInterval(interval);
   }, [isAutoPlay, showcaseItems.length]);
 
+  useEffect(() => {
+    // Deploy smoke test — GitHub push + Coolify erişim doğrulama
+    console.log("[MCARIS] github+coolify smoke ok — 2026-03-04");
+  }, []);
+
   const current = showcaseItems[activeTab] || showcaseItems[0];
 
   const waNumber = heroData.whatsappNumber || WHATSAPP_NUMBER;
